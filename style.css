@@ -1,0 +1,80 @@
+body { 
+    background:#0f1117;
+}
+
+.mono { 
+    font-family:'Space Mono',
+    monospace; 
+}
+
+.sidebar { 
+    width:270px;
+    min-width:270px;
+    background:#1a1d27;
+    border-right:2px solid #2e3248;
+    height:calc(100vh - 56px);
+    overflow-y:auto; 
+}
+
+.detail  { 
+    flex:1;
+    height:calc(100vh - 56px);
+    overflow-y:auto; 
+}
+
+.field-card { 
+    cursor:pointer;
+    border:2px solid transparent;
+    transition:.15s; 
+}
+
+.field-card:hover { 
+    border-color:#2e3248 !important; 
+}
+
+.field-card.active { 
+    border-color:#4ade80 !important;
+    background:rgba(74,222,128,.06) !important; 
+}
+
+.slot { cursor:pointer;
+    border:2px solid;
+    border-radius:8px;
+    font-family:'Space Mono',monospace;
+    font-size:11px;
+    padding:8px 4px;
+    text-align:center;
+    transition:.15s;
+    user-select:none; 
+}
+
+.slot.available { 
+    border-color:rgba(74,222,128,.3);
+    color:#4ade80;
+    background:rgba(74,222,128,.06); 
+}
+
+.slot.available:hover { 
+    border-color:#4ade80;
+    background:rgba(74,222,128,.15); 
+}
+
+.slot.booked { 
+    border-color:rgba(248,113,113,.3);
+    color:#f87171;
+    background:rgba(248,113,113,.06);
+    cursor:not-allowed; 
+}
+
+.slot.selected { 
+    border-color:#4ade80;
+    color:#4ade80;
+    background:rgba(74,222,128,.2);
+    box-shadow:0 0 0 3px rgba(74,222,128,.15); }
+
+.toast-wrap { 
+    position:fixed;
+    bottom:24px;
+    right:24px;
+    z-index:9999; 
+}
